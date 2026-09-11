@@ -22,6 +22,33 @@ The macOS build is the development target, but it is a complete app and is attac
 
 It opens in a phone‑sized window. Widen the window past 840 points and the tab bar becomes a side rail.
 
+## Linux (x86‑64)
+
+Three builds are on the Releases page (from 0.2.1).
+
+### AppImage (single file)
+
+    chmod +x fretboardtrainer-linux-x64-<version>.AppImage
+    ./fretboardtrainer-linux-x64-<version>.AppImage
+
+GTK 3 comes from your distribution (installed on any desktop). If it refuses to start with a FUSE error, install `libfuse2` (Ubuntu 22.04 and newer: `sudo apt install libfuse2`) or run it with `--appimage-extract-and-run`. Settings and progress live in `~/.local/share/dev.laneholloway.fretboard_trainer/`, the same place as the tarball build.
+
+### Flatpak
+
+Brings its own GTK, so nothing else to install.
+
+    flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+    flatpak install --user fretboardtrainer-linux-x64-<version>.flatpak
+
+Fretman then appears in your app menu, or run `flatpak run dev.laneholloway.Fretman`. Data lives under `~/.var/app/dev.laneholloway.Fretman/`.
+
+### Tarball
+
+1. Extract `fretboardtrainer-linux-x64-<version>.tar.gz` anywhere, e.g. `~/Apps/fretman`.
+2. Run `./fretboard_trainer`.
+
+Needs GTK 3 from your distribution (Debian/Ubuntu: `sudo apt install libgtk-3-0`; Fedora: `sudo dnf install gtk3`).
+
 ## Upgrading
 
-Progress and settings are kept on every platform. Android: open the new APK. macOS: replace `Fretman.app` in Applications.
+Progress and settings are kept on every platform. Android: open the new APK. macOS: replace `Fretman.app` in Applications. Flatpak: `flatpak install --user` the new file, it updates in place. AppImage and tarball: replace the file or directory.

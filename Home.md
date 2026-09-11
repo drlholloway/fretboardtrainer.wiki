@@ -2,13 +2,13 @@
 
 Fretman is a free app for learning the notes and chords on a **guitar or bass** fretboard. It asks quick multiple‑choice questions, four at a time, and walks you along a Duolingo‑style path from the low E string to barre chords and drop D.
 
-**Platforms:** iOS, Android. (A macOS build exists for development and is on the Releases page too.)
+**Platforms:** iOS, Android, Linux (x86‑64: AppImage, Flatpak or tarball) and macOS.
 
 <img src="images/learn.png" width="260"> <img src="images/q-fret-to-note.png" width="260"> <img src="images/q-name-to-chord.png" width="260">
 
 ## Start here
 
-1. [Installation](Installation) — Android APK, macOS, iOS
+1. [Installation](Installation) — Android APK, Linux, macOS, iOS
 2. [First steps](First-Steps) — pick your instrument, take the first lesson, run a drill
 3. [The learning path](Learning-Path) — what each unit teaches and how lessons unlock
 4. [Drills](Drills) — the four question types and their options
