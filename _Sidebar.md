@@ -1,4 +1,4 @@
-**Fretman**
+<img src="images/icon.png" width="28" align="absmiddle"> **Fretman**
 - [Home](Home)
 - [Installation](Installation)
 - [First steps](First-Steps)

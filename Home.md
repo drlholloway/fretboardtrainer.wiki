@@ -1,4 +1,4 @@
-# Fretman — Fretboard Trainer
+# <img src="images/icon.png" width="48" align="absmiddle"> Fretman — Fretboard Trainer
 
 Fretman is a free app for learning the notes and chords on a **guitar or bass** fretboard. It asks quick multiple‑choice questions, four at a time, and walks you along a Duolingo‑style path from the low E string to barre chords and drop D.
 
