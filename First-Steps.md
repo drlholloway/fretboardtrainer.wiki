@@ -10,7 +10,7 @@ The learning path always starts in standard tuning whatever you pick here; the t
 
 ## 2. Take the first lesson
 
-The **Learn** tab is the path. Press **Continue** on the card at the top, or tap the first lesson: *The low E string → Naturals, frets 0–5*.
+The **Learn** tab is the path. The card at the top, under the Fretman icon, names the next lesson; press **Continue** there, or tap the first lesson: *The low E string → Naturals, frets 0–5*.
 
 A lesson has three parts:
 

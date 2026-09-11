@@ -19,7 +19,9 @@ Fretman is a free app for learning the notes and chords on a **guitar or bass** 
 
 ## Downloads
 
-Ready‑made builds are on the [Releases page](https://github.com/drlholloway/fretboardtrainer/releases). Current release: **0.1.0** (2026‑09‑10). Every release's notes are also collected in the [changelog](https://github.com/drlholloway/fretboardtrainer/blob/main/CHANGELOG.md).
+Ready‑made builds are on the [Releases page](https://github.com/drlholloway/fretboardtrainer/releases). Current release: **0.2.0** (2026‑09‑11). Every release's notes are also collected in the [changelog](https://github.com/drlholloway/fretboardtrainer/blob/main/CHANGELOG.md).
+
+**0.2.0** adds the [octave shapes](Learning-Path#octave-shapes) unit to the learning path (after the low E and A strings) and to the free drill, shows the Fretman icon on the Learn screen, and fixes the **Next lesson** button on the result screen, which used to stay on the finished lesson. **0.1.0** was the first release.
 
 ## Support the project
 
