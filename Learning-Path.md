@@ -8,7 +8,9 @@ The **Learn** tab is a sequence of units, each a few lessons long, that follows 
 
 | Unit | Lessons | What you learn |
 |---|---|---|
-| One unit per string, low E to high E | Naturals frets 0–5 · Naturals frets 5–12 · Sharps and flats · String test | Every note on that string up to the octave. Naturals first, because they are the landmarks; then the notes in between, which each have two names. |
+| The low E string, then the A string | Naturals frets 0–5 · Naturals frets 5–12 · Sharps and flats · String test | Every note on that string up to the octave. Naturals first, because they are the landmarks; then the notes in between, which each have two names. |
+| Octave shapes | Two strings up, 2 frets higher · Two strings up, 3 frets higher · The long reaches · Test | How to find any note on a higher string from one you already know. See below. |
+| The D, G, B and high E strings | The same four lessons per string | With the octave shapes in hand, each new string is the notes you know moved by a shape. |
 | The whole fretboard | Naturals, all strings · All notes, all strings · Fretboard test | The same questions with every string mixed together. The test is twenty questions at 80%. |
 | Open chords | Major (C A G E D) · Minor (Am Em Dm) · Sevenths (E7 A7 D7 G7 B7 C7) · More open chords (minor sevenths, sus2, sus4) · Test | Recognize the shape and name it, and the reverse. |
 | Power chords | Root on the low E string · Root on the A string · Test | Root, fifth and octave; slide the shape and the root names the chord. |
@@ -17,9 +19,21 @@ The **Learn** tab is a sequence of units, each a few lessons long, that follows 
 
 A 7‑string guitar gets a unit for the low B string first and ends in **drop A** instead of drop D.
 
+### Octave shapes
+
+<img src="images/wiki-teach-octave.png" width="260"> <img src="images/q-octave.png" width="260">
+
+Once you know the low E and A strings you can find every other note on the neck by shape rather than by counting:
+
+- **Two strings up, two frets higher**: a note on the low E string is an octave higher on the D string two frets up (E at fret 3 is G; D at fret 5 is G). The same from the A string to the G string.
+- **Two strings up, three frets higher**: across the B string the shape stretches by one fret, because the B string is tuned a third rather than a fourth above the G. D string to B string, and G string to high E.
+- **The long reaches**: three strings up and three frets *back* from the low E to the G string, two frets back from the A string to the B string and from the D string to the high E; and the two E strings share every fret number two octaves apart.
+
+Each lesson draws the shape on the fretboard with three example notes, then asks "find A on the G string" with the A marked on the low E string and four numbered positions on the G string. The test mixes every shape.
+
 ## Bass
 
-Bass follows the same path without the open and barre chord units: one unit per string, the whole fretboard, power chords (root and fifth on the two lowest strings), then drop D. A 5‑ or 6‑string bass starts with the low B string; the 5‑string skips the drop unit because there is no common drop tuning for it.
+Bass follows the same path without the open and barre chord units: the E and A strings, the octave shapes that exist on four strings (two up and two frets higher, and E to G three frets back), the D and G strings, the whole fretboard, power chords (root and fifth on the two lowest strings), then drop D. A 5‑ or 6‑string bass starts with the low B string; the 5‑string skips the drop unit because there is no common drop tuning for it.
 
 ## Lessons
 

@@ -20,7 +20,7 @@ A lesson has three parts:
 
 <img src="images/lesson-teach.png" width="260"> <img src="images/q-wrong-answer.png" width="260"> <img src="images/wiki-lesson-passed.png" width="260">
 
-Practice lessons pass at 70%, tests at 80%. Passing unlocks the next lesson. See [The learning path](Learning-Path).
+Practice lessons pass at 70%, tests at 80%. Passing unlocks the next lesson. After the first two strings the path stops to teach the **octave shapes**, which is how you will find the notes on every other string. See [The learning path](Learning-Path).
 
 ## 3. Run a drill
 

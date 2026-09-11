@@ -4,13 +4,15 @@ The **Drill** tab is free practice. Choose what to be asked, press **Start**, an
 
 <img src="images/drill.png" width="260"> <img src="images/q-note-to-fret.png" width="260"> <img src="images/q-chord-to-name.png" width="260">
 
-## The four question types
+## The five question types
 
 Any mix can be on at once; the drill alternates between the types you enable.
 
 **Fret → Note.** A fretboard with one marked position (the other strings are dimmed) and the string and fret written underneath. Pick the note from four choices, each shown on the staff and by name. One of the wrong choices is always a near neighbor a semitone or two away, so you cannot get by on rough position alone.
 
 **Note → Fret.** A note on the staff with its name, and a fretboard with four lettered positions. Pick the one that sounds that note. Two of the wrong positions are usually on the same string as the right one.
+
+**Octave shapes.** A note marked and named on one string; pick which of four numbered positions on a higher string is the same note an octave up. The shapes are the ones from the [learning path](Learning-Path#octave-shapes); the wrong positions are within a few frets of the right one.
 
 **Chord → Name.** A chord shape in a five‑fret window with its tab underneath. Pick the name from four; the wrong ones share the root or the quality with the right answer (A, Am, Am7, E…).
 
@@ -19,7 +21,7 @@ Any mix can be on at once; the drill alternates between the types you enable.
 ## Options
 
 - **Up to fret** (notes): the highest fret asked about, 3 up to the last fret on the neck. Chord drills use the same limit for the root fret of movable shapes, up to 12.
-- **Natural notes only**: no sharps or flats, for the first weeks.
+- **Natural notes only**: no sharps or flats, for the first weeks. Applies to the note and octave drills.
 - **Strings**: tap the chips to leave strings out; all on means every string.
 - **Open chords / Power chords / Barre chords**: which chord families to draw from. Bass has power chords only; open and barre shapes are guitar shapes.
 - **How many**: 10, 20, 50, or **Endless**, which runs until you press **Finish** and shows a running score in the header instead of a progress bar.
